@@ -1,0 +1,26 @@
+STOCKIFY API - QUICK START
+
+1. Extract folder stockify-api.
+2. Open folder in VS Code.
+3. Run: npm install
+4. Copy .env.example menjadi .env
+5. Isi MONGODB_URI dengan connection string MongoDB Atlas milikmu.
+6. Di MongoDB Atlas, buat Database User dan izinkan IP address perangkat di Network Access.
+7. Run: npm run dev
+8. Buka http://localhost:3000/api/health
+9. Import postman/Stockify-API.postman_collection.json ke Postman.
+
+PUSH KE GITHUB:
+1. Buat repository kosong bernama stockify-api di GitHub.
+2. Dari terminal folder project:
+   git init
+   git add .
+   git commit -m "Initial commit: Stockify Inventory Management API"
+   git branch -M main
+   git remote add origin https://github.com/USERNAME/stockify-api.git
+   git push -u origin main
+
+PENTING:
+- Jangan upload file .env.
+- Jangan bagikan MongoDB connection string/password.
+- package-lock.json akan dibuat saat menjalankan npm install.
